@@ -1,0 +1,38 @@
+{
+  "name": "ibraheema05",
+  "version": "1.0.0",
+  "description": "Vulnerablle Microservices Application",
+  "homepage": "https://github.com/IbraheemA05/Microservice-Vulnerable-application#readme",
+  "bugs": {
+    "url": "https://github.com/IbraheemA05/Microservice-Vulnerable-application/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/IbraheemA05/Microservice-Vulnerable-application.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "authController.js",
+  "scripts": {
+    "dev": "nodemon authController.js",
+    "start": "node authController.js"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.6",
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.0",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.0",
+    "mongodb": "^7.1.0",
+    "mongoose": "9.1.6",
+    "nodemailer": "9.0.2",
+    "uuid": "13.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  },
+  "overrides": {
+    "qs@<=6.15.2": "6.15.2"
+  }
+}
